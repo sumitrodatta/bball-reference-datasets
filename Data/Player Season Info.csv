@@ -32634,7 +32634,7 @@ season,lg,player,player_id,age,team,pos,experience
 2026,NBA,Marvin Bagley III,baglema01,26,DAL,PF,8
 2026,NBA,Marvin Bagley III,baglema01,26,WAS,PF,8
 2026,NBA,Ace Bailey,baileac01,19,UTA,SF,1
-2026,NBA,Adama-Alpha Bal,balad01,22,MEM,NA,1
+2026,NBA,Adama-Alpha Bal,balad01,22,MEM,SG,1
 2026,NBA,Patrick Baldwin Jr.,baldwpa01,23,3TM,SF,4
 2026,NBA,Patrick Baldwin Jr.,baldwpa01,23,LAC,SF,4
 2026,NBA,Patrick Baldwin Jr.,baldwpa01,23,PHI,SF,4
@@ -32654,8 +32654,9 @@ season,lg,player,player_id,age,team,pos,experience
 2026,NBA,Scottie Barnes,barnesc01,24,TOR,PF,5
 2026,NBA,Brooks Barnhizer,barnhbr01,23,OKC,SG,1
 2026,NBA,RJ Barrett,barrerj01,25,TOR,SF,7
-2026,NBA,Charles Bassey,bassech01,25,3TM,C,5
+2026,NBA,Charles Bassey,bassech01,25,4TM,C,5
 2026,NBA,Charles Bassey,bassech01,25,BOS,C,5
+2026,NBA,Charles Bassey,bassech01,25,GSW,C,5
 2026,NBA,Charles Bassey,bassech01,25,MEM,C,5
 2026,NBA,Charles Bassey,bassech01,25,PHI,C,5
 2026,NBA,Jamison Battle,battlja01,24,TOR,SF,2
@@ -32674,6 +32675,8 @@ season,lg,player,player_id,age,team,pos,experience
 2026,NBA,Devin Booker,bookede01,29,PHO,SG,11
 2026,NBA,Chris Boucher,bouchch01,33,BOS,PF,9
 2026,NBA,Jamaree Bouyea,bouyeja01,26,PHO,PG,4
+2026,NBA,Tony Bradley,bradlto01,28,2TM,C,8
+2026,NBA,Tony Bradley,bradlto01,28,ATL,C,8
 2026,NBA,Tony Bradley,bradlto01,28,IND,C,8
 2026,NBA,Malaki Branham,branhma01,22,WAS,SG,4
 2026,NBA,Christian Braun,braunch01,24,DEN,SG,4
@@ -32813,6 +32816,8 @@ season,lg,player,player_id,age,team,pos,experience
 2026,NBA,Paul George,georgpa01,35,PHI,PF,16
 2026,NBA,Taj Gibson,gibsota01,40,MEM,C,17
 2026,NBA,Josh Giddey,giddejo01,23,CHI,PG,5
+2026,NBA,Keshon Gilbert,gilbeke01,22,2TM,SG,1
+2026,NBA,Keshon Gilbert,gilbeke01,22,ATL,SG,1
 2026,NBA,Keshon Gilbert,gilbeke01,22,WAS,PG,1
 2026,NBA,Shai Gilgeous-Alexander,gilgesh01,27,OKC,PG,8
 2026,NBA,Anthony Gill,gillan01,33,WAS,PF,6
@@ -32824,6 +32829,7 @@ season,lg,player,player_id,age,team,pos,experience
 2026,NBA,Aaron Gordon,gordoaa01,30,DEN,PF,12
 2026,NBA,Eric Gordon,gordoer01,37,PHI,SG,18
 2026,NBA,Jerami Grant,grantje01,31,POR,PF,12
+2026,NBA,Hayden Gray,grayha01,22,UTA,NA,1
 2026,NBA,A.J. Green,greenaj01,26,MIL,SG,4
 2026,NBA,Draymond Green,greendr01,35,GSW,PF,14
 2026,NBA,Javonte Green,greenja02,32,DET,SG,7
@@ -32831,6 +32837,7 @@ season,lg,player,player_id,age,team,pos,experience
 2026,NBA,Jeff Green,greenje02,39,HOU,PF,18
 2026,NBA,Josh Green,greenjo02,25,CHO,SG,6
 2026,NBA,Quentin Grimes,grimequ01,25,PHI,SG,5
+2026,NBA,Mouhamadou Gueye,gueyemo01,27,CHI,PF,2
 2026,NBA,Mouhamed Gueye,gueyemo02,23,ATL,PF,3
 2026,NBA,Rui Hachimura,hachiru01,27,LAL,PF,7
 2026,NBA,PJ Hall,hallpj01,23,2TM,C,2
@@ -32874,7 +32881,7 @@ season,lg,player,player_id,age,team,pos,experience
 2026,NBA,Al Horford,horfoal01,39,GSW,C,19
 2026,NBA,Caleb Houstan,houstca01,23,ATL,SF,4
 2026,NBA,Jett Howard,howarje01,22,ORL,SF,3
-2026,NBA,Kevin Huerter,huertke01,27,2TM,SG,8
+2026,NBA,Kevin Huerter,huertke01,27,2TM,SF,8
 2026,NBA,Kevin Huerter,huertke01,27,CHI,SF,8
 2026,NBA,Kevin Huerter,huertke01,27,DET,SG,8
 2026,NBA,Jay Huff,huffja01,27,IND,C,5
@@ -33080,9 +33087,12 @@ season,lg,player,player_id,age,team,pos,experience
 2026,NBA,Ryan Nembhard,nembhry01,22,DAL,PG,1
 2026,NBA,Aaron Nesmith,nesmiaa01,26,IND,SF,6
 2026,NBA,Asa Newell,newelas01,20,ATL,PF,1
+2026,NBA,Tristen Newton,newtotr01,24,HOU,SG,2
 2026,NBA,N'Faly Dante,nfalyda01,24,ATL,C,2
 2026,NBA,Zeke Nnaji,nnajize01,25,DEN,PF,6
 2026,NBA,Jusuf Nurkić,nurkiju01,31,UTA,C,12
+2026,NBA,Josh Oduro,odurojo01,25,NOP,PF,1
+2026,NBA,Toby Okani,okanito01,24,MEM,SG,1
 2026,NBA,Josh Okogie,okogijo01,27,HOU,SG,8
 2026,NBA,Onyeka Okongwu,okongon01,25,ATL,C,6
 2026,NBA,Isaac Okoro,okorois01,25,CHI,SG,6
@@ -33176,6 +33186,7 @@ season,lg,player,player_id,age,team,pos,experience
 2026,NBA,Dennis Schröder,schrode01,32,2TM,PG,13
 2026,NBA,Dennis Schröder,schrode01,32,CLE,PG,13
 2026,NBA,Dennis Schröder,schrode01,32,SAC,PG,13
+2026,NBA,Tre Scott,scotttr01,29,BRK,PF,2
 2026,NBA,Mark Sears,searsma01,23,MIL,PG,1
 2026,NBA,Alperen Şengün,sengual01,23,HOU,C,5
 2026,NBA,Brice Sensabaugh,sensabr01,22,UTA,SF,3
@@ -33285,6 +33296,7 @@ season,lg,player,player_id,age,team,pos,experience
 2026,NBA,Coby White,whiteco01,25,2TM,SG,7
 2026,NBA,Coby White,whiteco01,25,CHI,SG,7
 2026,NBA,Coby White,whiteco01,25,CHO,SG,7
+2026,NBA,Dariq Whitehead,whiteda01,21,MEM,SF,3
 2026,NBA,Derrick White,whitede01,31,BOS,SG,9
 2026,NBA,Cam Whitmore,whitmca01,21,WAS,SF,3
 2026,NBA,Aaron Wiggins,wiggiaa01,27,OKC,SG,5
@@ -33298,6 +33310,7 @@ season,lg,player,player_id,age,team,pos,experience
 2026,NBA,Jaylin Williams,willija07,23,OKC,PF,4
 2026,NBA,Nate Williams,willije02,26,GSW,SG,4
 2026,NBA,Kenrich Williams,willike04,31,OKC,PF,8
+2026,NBA,Lucas Williamson,willilu01,27,MEM,SG,1
 2026,NBA,Mark Williams,willima07,24,PHO,C,4
 2026,NBA,Patrick Williams,willipa01,24,CHI,PF,6
 2026,NBA,Robert Williams,williro04,28,POR,C,8

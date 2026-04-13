@@ -4753,7 +4753,7 @@ Jaylen Hoard,hoardja01,F,80,216,1999-03-30,Wake Forest,2020,2022,2019-11-10T00:0
 Miye Oni,onimi01,G,77,206,1997-08-04,Yale,2020,2022,2019-11-11T00:00:00Z,FALSE
 Brian Bowen,bowenbr02,F,79,199,1998-10-02,NA,2020,2021,2019-11-12T00:00:00Z,FALSE
 Devon Hall,hallde01,G,74,215,1995-07-07,Virginia,2020,2020,2019-11-12T00:00:00Z,FALSE
-DaQuan Jeffries,jeffrda01,G-F,77,222,1997-08-30,"Oral Roberts, Tulsa",2020,2025,2019-11-15T00:00:00Z,FALSE
+DaQuan Jeffries,jeffrda01,G-F,77,222,1997-08-30,"Oral Roberts, Tulsa",2020,2026,2019-11-15T00:00:00Z,FALSE
 Zylan Cheatham,cheatzy01,F,77,220,1995-11-17,"San Diego State, Arizona State",2020,2022,2019-11-16T00:00:00Z,FALSE
 Oshae Brissett,brissos01,F,79,210,1998-06-20,Syracuse,2020,2025,2019-11-18T00:00:00Z,FALSE
 Dewan Hernandez,hernade01,F,82,235,1996-12-09,Miami (FL),2020,2020,2019-11-18T00:00:00Z,FALSE
@@ -4985,7 +4985,7 @@ Neemias Queta,quetane01,C,84,248,1999-07-13,Utah State University,2022,2026,2021
 Trevelin Queen,queentr01,G,77,190,1997-02-25,"College of Marin, New Mexico Military Institute, New Mexico State",2022,2025,2021-12-18T00:00:00Z,FALSE
 Myles Powell,powelmy01,G,74,195,1997-07-07,Seton Hall,2022,2022,2021-12-20T00:00:00Z,FALSE
 Ade Murkey,murkead01,G,77,200,1998-01-29,Denver,2022,2022,2021-12-22T00:00:00Z,FALSE
-Tre Scott,scotttr01,F,80,225,1996-11-25,Cincinnati,2022,2022,2021-12-22T00:00:00Z,FALSE
+Tre Scott,scotttr01,F,80,225,1996-11-25,Cincinnati,2022,2026,2021-12-22T00:00:00Z,FALSE
 Moses Wright,wrighmo01,F,80,226,1998-12-23,Georgia Tech,2022,2022,2021-12-22T00:00:00Z,FALSE
 Carlik Jones,jonesca03,G,72,174,1997-12-23,"Radford, Louisville",2022,2023,2021-12-23T00:00:00Z,FALSE
 Cat Barber,barbeca01,G,74,180,1994-07-25,NC State,2022,2022,2021-12-25T00:00:00Z,FALSE
@@ -4998,7 +4998,7 @@ Cameron McGriff,mcgrica01,F,79,220,1997-09-30,Oklahoma State,2022,2022,2021-12-2
 Xavier Moon,moonxa01,G,72,165,1995-01-02,"Northwest Florida State College, Morehead State University",2022,2024,2021-12-27T00:00:00Z,FALSE
 Brandon Williams,willibr03,G,73,190,1999-11-22,Arizona,2022,2026,2021-12-27T00:00:00Z,FALSE
 Jordan Goodwin,goodwjo01,G,75,215,1998-10-23,Saint Louis,2022,2026,2021-12-28T00:00:00Z,FALSE
-Olivier Sarr,sarrol01,C,82,240,1999-02-20,"Wake Forest, Kentucky",2022,2024,2021-12-28T00:00:00Z,FALSE
+Olivier Sarr,sarrol01,C,82,240,1999-02-20,"Wake Forest, Kentucky",2022,2026,2021-12-28T00:00:00Z,FALSE
 Craig Sword,swordcr01,G,75,196,1994-01-16,Mississippi State,2022,2022,2021-12-28T00:00:00Z,FALSE
 Rob Edwards,edwarro01,G,77,205,1997-01-20,"Cleveland State University, Arizona State",2022,2022,2021-12-29T00:00:00Z,FALSE
 Mac McClung,mccluma01,G,74,185,1999-01-06,"Georgetown, Texas Tech",2022,2026,2021-12-29T00:00:00Z,FALSE
@@ -5174,7 +5174,7 @@ Jalen Slawson,slawsja01,F,79,215,1999-10-22,Furman University,2024,2026,2023-11-
 Gui Santos,santogu01,F,79,185,2002-06-22,NA,2024,2026,2023-11-16T00:00:00Z,FALSE
 Sidy Cissoko,cissosi01,G,78,220,2004-04-02,NA,2024,2026,2023-11-20T00:00:00Z,FALSE
 Noah Clowney,clownno01,F,82,210,2004-07-14,Alabama,2024,2026,2023-11-25T00:00:00Z,FALSE
-Dariq Whitehead,whiteda01,F,78,220,2004-08-01,Duke,2024,2025,2023-11-25T00:00:00Z,FALSE
+Dariq Whitehead,whiteda01,F,78,220,2004-08-01,Duke,2024,2026,2023-11-25T00:00:00Z,FALSE
 Jalen Hood-Schifino,hoodsja01,G,77,210,2003-06-19,Indiana,2024,2025,2023-11-27T00:00:00Z,FALSE
 Dexter Dennis,dennide01,G,77,210,1999-02-09,"Wichita State, Texas A&M",2024,2024,2023-12-01T00:00:00Z,FALSE
 Jacob Toppin,toppija01,F,81,200,2000-05-08,"Rhode Island, Kentucky",2024,2026,2023-12-05T00:00:00Z,FALSE
@@ -5409,5 +5409,9 @@ Payton Sandfort,sandfpa01,G,79,215,2002-12-04,Iowa,2026,2026,2026-03-18T00:00:00
 Alex Morales,moralal01,G,78,180,1997-11-21,"Prince George Community College, Wagner College",2026,2026,2026-03-19T00:00:00Z,FALSE
 Cormac Ryan,ryanco01,G,77,195,1998-10-26,"Stanford, Notre Dame, UNC",2026,2026,2026-03-19T00:00:00Z,FALSE
 CJ Huntley,huntlcj01,F,81,190,2002-01-06,Appalachian State University,2026,2026,2026-03-22T00:00:00Z,FALSE
-Adama-Alpha Bal,balad01,NA,NA,NA,NA,NA,2026,2026,2026-03-28T00:00:00Z,FALSE
-Alex Antetokounmpo,antetal01,NA,NA,NA,NA,NA,2026,2026,2026-03-31T00:00:00Z,FALSE
+Adama-Alpha Bal,balad01,G,79,190,2003-12-18,"Arizona, Santa Clara",2026,2026,2026-03-28T00:00:00Z,FALSE
+Alex Antetokounmpo,antetal01,F,80,214,2001-08-27,NA,2026,2026,2026-03-31T00:00:00Z,FALSE
+Lucas Williamson,willilu01,G,76,205,1999-01-28,Loyola Chicago,2026,2026,2026-04-01T00:00:00Z,FALSE
+Toby Okani,okanito01,F,80,210,2001-10-05,"Duquesne, University of Illinois at Chicago, West Virginia",2026,2026,2026-04-03T00:00:00Z,FALSE
+Josh Oduro,odurojo01,F,81,240,2000-10-14,"George Mason, Providence",2026,2026,2026-04-07T00:00:00Z,FALSE
+Hayden Gray,grayha01,NA,NA,NA,NA,NA,2026,2026,2026-04-12T00:00:00Z,FALSE
