@@ -5,14 +5,14 @@ library(polite)
 
 source("Tm & Player Seasons.R")
 
-current_seas=2026
+current_seas=2027
 
 # #run this once during first update of season (draft info wouldn't change on month by month basis)
-# old_dph=read_csv("Data/Draft Pick History.csv") %>% filter(season != current_seas-1)
-# new_seas_draft_picks=get_draft_picks(current_seas-1)
-# new_dph=bind_rows(old_dph,new_seas_draft_picks) %>%
-#   arrange(desc(season),lg,overall_pick)
-# write_csv(new_dph,"Data/Draft Pick History.csv")
+old_dph=read_csv("Data/Draft Pick History.csv") %>% filter(season != current_seas-1)
+new_seas_draft_picks=get_draft_picks(current_seas-1)
+new_dph=bind_rows(old_dph,new_seas_draft_picks) %>%
+  arrange(desc(season),lg,overall_pick)
+write_csv(new_dph,"Data/Draft Pick History.csv")
 
 add_new_team_seas <- function(seas = 2021, type = "per_game-team") {
   file_stat_relations=tribble(
